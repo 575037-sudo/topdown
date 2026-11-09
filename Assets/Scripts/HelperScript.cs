@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -19,14 +20,36 @@ public class HelperScript : MonoBehaviour
         moveVel = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = new Vector2(moveVel.x * speed, moveVel.y * speed);
 
-        if (rb.linearVelocityX != 0 || rb.linearVelocityY != 0)
+        if (rb.linearVelocityY > 0)
         {
-            anim.SetBool("Walk", true);
+            anim.SetBool("WalkUp", true);
 
+            if (rb.linearVelocityX > 0)
+            {
+                anim.SetBool("WalkUp", false);
+            }
         }
-        else
+        if (rb.linearVelocityY < 0)
         {
-            anim.SetBool("Walk", false);
+            anim.SetBool("WalkDown", true);
+        }
+        if (rb.linearVelocityX > 0)
+        {
+            anim.SetBool("WalkRight", true);
+        }
+        if (rb.linearVelocityX < 0)
+        {
+            anim.SetBool("WalkLeft", true);
+        }
+        if (rb.linearVelocityX == 0)
+        {
+            anim.SetBool("WalkLeft", false);
+            anim.SetBool("WalkRight", false);
+        }
+        if (rb.linearVelocityY == 0)
+        {
+            anim.SetBool("WalkUp", false);
+            anim.SetBool("WalkDown", false);
         }
     }
 
