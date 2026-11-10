@@ -31,7 +31,7 @@ public class PlayerScript : MonoBehaviour
     void Update()
     {
 
-        Projectile();
+     
         helper.PlayerMove();
         PlayerCrouch();
 
@@ -40,20 +40,7 @@ public class PlayerScript : MonoBehaviour
 
 
     }
-    void Projectile()
-    {
-        if (attackAction.WasPressedThisFrame())
-        {
-            GameObject clone;
-            clone = Instantiate(weapon, transform.position, transform.rotation);
 
-            Rigidbody2D rb = clone.GetComponent<Rigidbody2D>();
-
-            rb.linearVelocity = new Vector2(1, 0);
-
-            rb.transform.position = new Vector3(transform.position.x, transform.position.y + 0, transform.position.z + 1);
-        }
-    }
     void PlayerCrouch()
     {
 

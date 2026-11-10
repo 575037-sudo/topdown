@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: da8cd6df423f23d43885a26617a8ab5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1486155472949987827
+    second: '!$SOL_Deci_Tree_0'
+  - first:
+      213: 499104486939298767
+    second: '!$SOL_Deci_Tree_1'
+  - first:
+      213: 3360041353481872737
+    second: '!$SOL_Deci_Tree_2'
+  - first:
+      213: -8962113707440752665
+    second: '!$SOL_Deci_Tree_3'
+  - first:
+      213: 2240960304501923196
+    second: '!$SOL_Deci_Tree_4'
+  - first:
+      213: 4417157060105794384
+    second: '!$SOL_Deci_Tree_5'
+  - first:
+      213: -6697212960687108656
+    second: '!$SOL_Deci_Tree_6'
+  - first:
+      213: 6437145597305725618
+    second: '!$SOL_Deci_Tree_7'
+  - first:
+      213: -8080120240717351564
+    second: '!$SOL_Deci_Tree_8'
+  - first:
+      213: -2224965205692339823
+    second: '!$SOL_Deci_Tree_9'
+  - first:
+      213: 7005431408055506971
+    second: '!$SOL_Deci_Tree_10'
+  - first:
+      213: -1161968186630808953
+    second: '!$SOL_Deci_Tree_11'
+  - first:
+      213: -6125339862278034795
+    second: '!$SOL_Deci_Tree_12'
+  - first:
+      213: 350703841076964142
+    second: '!$SOL_Deci_Tree_13'
+  - first:
+      213: 5478760100565164289
+    second: '!$SOL_Deci_Tree_14'
+  - first:
+      213: -1593497226617632033
+    second: '!$SOL_Deci_Tree_15'
+  - first:
+      213: -5421637022517804164
+    second: '!$SOL_Deci_Tree_16'
+  - first:
+      213: -7704405478215258144
+    second: '!$SOL_Deci_Tree_17'
+  - first:
+      213: 3438373800602468882
+    second: '!$SOL_Deci_Tree_18'
+  - first:
+      213: -3277482857326902003
+    second: '!$SOL_Deci_Tree_19'
+  - first:
+      213: -1540632410546521022
+    second: '!$SOL_Deci_Tree_20'
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_0'
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 476
+        width: 98
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0630d9a87d106be0800000000000000
+      internalID: -1486155472949987827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_1'
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 477
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb02d1f2ec2de600800000000000000
+      internalID: 499104486939298767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_2'
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 478
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165e8e80fc341ae20800000000000000
+      internalID: 3360041353481872737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_3'
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 322
+        width: 111
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7b55ff01d20a380800000000000000
+      internalID: -8962113707440752665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_4'
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 478
+        width: 97
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d9699168d791f10800000000000000
+      internalID: 2240960304501923196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_5'
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 477
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053f6bc61f4ec4d30800000000000000
+      internalID: 4417157060105794384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_6'
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 478
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd4a1dab48be03a0800000000000000
+      internalID: -6697212960687108656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_7'
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 476
+        width: 104
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2a0e6b0d5555950800000000000000
+      internalID: 6437145597305725618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_8'
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 477
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475399d8375addf80800000000000000
+      internalID: -8080120240717351564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_9'
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 478
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199aa1d0fe55f11e0800000000000000
+      internalID: -2224965205692339823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_10'
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 316
+        width: 107
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18538fcfba483160800000000000000
+      internalID: 7005431408055506971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_11'
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 317
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ad093371cdfdfe0800000000000000
+      internalID: -1161968186630808953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_12'
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 318
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aa06449db6efaa0800000000000000
+      internalID: -6125339862278034795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_13'
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 322
+        width: 111
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2be1cc0943fdd400800000000000000
+      internalID: 350703841076964142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_14'
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 157
+        width: 111
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10125c3a847780c40800000000000000
+      internalID: 5478760100565164289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_15'
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 159
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdac2e017b2c2e9e0800000000000000
+      internalID: -1593497226617632033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_16'
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 158
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7348b36ad972c4b0800000000000000
+      internalID: -5421637022517804164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_17'
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 157
+        width: 100
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efe7698904741590800000000000000
+      internalID: -7704405478215258144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_18'
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 159
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2128bed11ce87bf20800000000000000
+      internalID: 3438373800602468882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_19'
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 158
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d050993c4ba0482d0800000000000000
+      internalID: -3277482857326902003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: '!$SOL_Deci_Tree_20'
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 162
+        width: 80
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cbbe73cf29e9ae0800000000000000
+      internalID: -1540632410546521022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      '!$SOL_Deci_Tree_0': -1486155472949987827
+      '!$SOL_Deci_Tree_1': 499104486939298767
+      '!$SOL_Deci_Tree_10': 7005431408055506971
+      '!$SOL_Deci_Tree_11': -1161968186630808953
+      '!$SOL_Deci_Tree_12': -6125339862278034795
+      '!$SOL_Deci_Tree_13': 350703841076964142
+      '!$SOL_Deci_Tree_14': 5478760100565164289
+      '!$SOL_Deci_Tree_15': -1593497226617632033
+      '!$SOL_Deci_Tree_16': -5421637022517804164
+      '!$SOL_Deci_Tree_17': -7704405478215258144
+      '!$SOL_Deci_Tree_18': 3438373800602468882
+      '!$SOL_Deci_Tree_19': -3277482857326902003
+      '!$SOL_Deci_Tree_2': 3360041353481872737
+      '!$SOL_Deci_Tree_20': -1540632410546521022
+      '!$SOL_Deci_Tree_3': -8962113707440752665
+      '!$SOL_Deci_Tree_4': 2240960304501923196
+      '!$SOL_Deci_Tree_5': 4417157060105794384
+      '!$SOL_Deci_Tree_6': -6697212960687108656
+      '!$SOL_Deci_Tree_7': 6437145597305725618
+      '!$SOL_Deci_Tree_8': -8080120240717351564
+      '!$SOL_Deci_Tree_9': -2224965205692339823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
