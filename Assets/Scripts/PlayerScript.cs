@@ -1,28 +1,37 @@
+using System.Collections;
 using UnityEditor.Experimental.GraphView;
+using UnityEditor.Rendering;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerScript : MonoBehaviour
 {
-    InputAction crouchAction;
     Animator anim;
     InputAction attackAction;
+    InputAction moveAction;
     HelperScript helper;
     SpriteRenderer sr;
+    Rigidbody2D rb;
+    public float attackDelay;
+    public Transform weaponTransform;
+    public float weaponRange;
+    public int weaponDamage;
+    public LayerMask enemyLayer;
 
 
-    public GameObject weapon;
+    
 
-    private Vector2 moveVel;
+ 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         anim = GetComponent<Animator>();
         helper = gameObject.AddComponent<HelperScript>();
         attackAction = InputSystem.actions.FindAction("Attack");
-        crouchAction = InputSystem.actions.FindAction("Crouch");
-    
-
+        moveAction = InputSystem.actions.FindAction("Move");
+        rb = GetComponent<Rigidbody2D>();
+        
 
         sr = GetComponent<SpriteRenderer>();
     }
@@ -30,38 +39,112 @@ public class PlayerScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
-     
-        helper.PlayerMove();
-        PlayerCrouch();
-
-
-
-
+        PlayerMove();
+        PlayerAttack();
 
     }
-
-    void PlayerCrouch()
+    public void PlayerMove()
     {
+        float speed = 1;
+        Vector2 moveVel;
+        moveVel = moveAction.ReadValue<Vector2>();
+        rb.linearVelocity = new Vector2(moveVel.x * speed, moveVel.y * speed);
 
-        if (crouchAction.WasPressedThisFrame())
+        // Idle 
+        if (rb.linearVelocityX == 0 && rb.linearVelocityY == 0)
         {
-            anim.SetBool("Crouch", true);
-     
-        }
-        if(crouchAction.WasReleasedThisFrame())
-        {
-            anim.SetBool("Crouch", false);
- 
-        }
-        
+            anim.SetBool("BeIdle", true);
 
-        
-                
+        }
+        else anim.SetBool("BeIdle", false);
+        // Up
+        if (rb.linearVelocityY > 0)
+        {
+            anim.SetBool("WalkUp", true);
+            // if moving left or right the up animation stops so the corresponding direction animation can start
+            if (rb.linearVelocityX > 0 || rb.linearVelocityX < 0)
+            {
+                anim.SetBool("WalkUp", false);
+            }
+        }
+        // Down
+        if (rb.linearVelocityY < 0)
+        {
+            anim.SetBool("WalkDown", true);
+            // if moving left or right the down animation stops so the corresponding direction animation can start
+            if (rb.linearVelocityX > 0 || rb.linearVelocityX < 0)
+            {
+                anim.SetBool("WalkDown", false);
+            }
+        }
+        // Right
+        if (rb.linearVelocityX > 0)
+        {
+            anim.SetBool("WalkRight", true);
+        }
+        // Left
+        if (rb.linearVelocityX < 0)
+        {
+            anim.SetBool("WalkLeft", true);
+        }
+        // stops left and right animations if player isnt moving those directions
+        if (rb.linearVelocityX == 0)
+        {
+            anim.SetBool("WalkLeft", false);
+            anim.SetBool("WalkRight", false);
+        }
+        // stops the up and down animations if the player isnt moving those directions
+        if (rb.linearVelocityY == 0)
+        {
+            anim.SetBool("WalkUp", false);
+            anim.SetBool("WalkDown", false);
+        }
     }
-            
+
+    public void PlayerAttack()
+    {
+        if (attackAction.WasPressedThisFrame() && rb.linearVelocityY > 0)
+        {
+            anim.SetBool("AttackUp", true);
+            StartCoroutine(Attack());
+
+        }
+        if (attackAction.WasPressedThisFrame() && rb.linearVelocityY < 0)
+        {
+            anim.SetBool("AttackDown", true);
+        }
+        if (attackAction.WasPressedThisFrame() && rb.linearVelocityX > 0)
+        {
+            anim.SetBool("AttackRight", true);
+        }
+        if (attackAction.WasPressedThisFrame() && rb.linearVelocityX < 0)
+        {
+            anim.SetBool("AttackLeft", true);
+        }
+        else if (attackAction.WasReleasedThisFrame())
+        {
+            anim.SetBool("AttackUp", false);
+            anim.SetBool("AttackDown", false);
+            anim.SetBool("AttackLeft", false);
+            anim.SetBool("AttackRight", false);
+
+
+        }
+
+    }
+    IEnumerator Attack()
+    {
+        Collider2D enemy = Physics2D.OverlapCircle(weaponTransform.position, weaponRange, enemyLayer);
+        yield return new WaitForSeconds(attackDelay);
+    }
 }
 
+
+
+
+ 
+
+    
 
 
 

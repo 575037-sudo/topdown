@@ -11690,9 +11690,10 @@ GameObject:
   - component: {fileID: 1136061516}
   - component: {fileID: 1136061515}
   - component: {fileID: 1136061514}
-  m_Layer: 0
+  - component: {fileID: 1136061517}
+  m_Layer: 3
   m_Name: Slime2_Idle_body_0
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11794,6 +11795,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1136061517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1136061513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08399caeb2f68d747b0353559132f666, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Slime
+  maxHealth: 3
+  currentHealth: 0
 --- !u!1 &1660538920
 GameObject:
   m_ObjectHideFlags: 0
@@ -14146,6 +14161,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1816417731
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1816417732}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1816417732
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816417731}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.018, y: 0.338, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4310928588269214889}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1693758981780843118
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14244,7 +14290,8 @@ Transform:
   m_LocalPosition: {x: 2.398, y: -2.055, z: 0}
   m_LocalScale: {x: 1.25, y: 1.25, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1816417732}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5401342870712447223
@@ -14341,7 +14388,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ce8bc5d7dcb12549b2ae01432f0761c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  weapon: {fileID: 1583878832010759899, guid: c75a21af63896a947bf253dd7c73bd42, type: 3}
+  attackDelay: 0.1
+  weaponTransform: {fileID: 1816417732}
+  weaponRange: 1
+  weaponDamage: 1
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!50 &9104933859514493349
 Rigidbody2D:
   serializedVersion: 5
