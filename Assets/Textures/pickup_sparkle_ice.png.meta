@@ -1,0 +1,543 @@
+fileFormatVersion: 2
+guid: cb5847e5ba2a71142be0d72cd9ac2488
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -801354497938051439
+    second: pickup_sparkle_ice_0
+  - first:
+      213: -4463368381877408719
+    second: pickup_sparkle_ice_1
+  - first:
+      213: -8405125730906850538
+    second: pickup_sparkle_ice_2
+  - first:
+      213: -3882462340294232556
+    second: pickup_sparkle_ice_3
+  - first:
+      213: -7220358687785738535
+    second: pickup_sparkle_ice_4
+  - first:
+      213: 921540177584198501
+    second: pickup_sparkle_ice_5
+  - first:
+      213: -1860025844098815881
+    second: pickup_sparkle_ice_6
+  - first:
+      213: -6845453521929271025
+    second: pickup_sparkle_ice_7
+  - first:
+      213: -1872547163620736476
+    second: pickup_sparkle_ice_8
+  - first:
+      213: -2044556673007185229
+    second: pickup_sparkle_ice_9
+  - first:
+      213: -7517759745514268482
+    second: pickup_sparkle_ice_10
+  - first:
+      213: -2085376029224739705
+    second: pickup_sparkle_ice_11
+  - first:
+      213: -7113709363434959283
+    second: pickup_sparkle_ice_12
+  - first:
+      213: 5194647714274159826
+    second: pickup_sparkle_ice_13
+  - first:
+      213: 4548016586028664702
+    second: pickup_sparkle_ice_14
+  - first:
+      213: -7988854214883046134
+    second: pickup_sparkle_ice_15
+  - first:
+      213: -8843354632936221162
+    second: pickup_sparkle_ice_16
+  - first:
+      213: -4232676398224380955
+    second: pickup_sparkle_ice_17
+  - first:
+      213: -4425579811951384775
+    second: pickup_sparkle_ice_18
+  - first:
+      213: 6307242166649270476
+    second: pickup_sparkle_ice_19
+  - first:
+      213: 7683325067641303809
+    second: pickup_sparkle_ice_20
+  - first:
+      213: -7277274836359581659
+    second: pickup_sparkle_ice_21
+  - first:
+      213: 6942740622198946036
+    second: pickup_sparkle_ice_22
+  - first:
+      213: 90003058822172547
+    second: pickup_sparkle_ice_23
+  - first:
+      213: 1939563016472498098
+    second: pickup_sparkle_ice_24
+  - first:
+      213: 5912554047757808445
+    second: pickup_sparkle_ice_25
+  - first:
+      213: -2432147856909100077
+    second: pickup_sparkle_ice_26
+  - first:
+      213: 2113858219098610096
+    second: pickup_sparkle_ice_27
+  - first:
+      213: 5144659147979269431
+    second: pickup_sparkle_ice_28
+  - first:
+      213: -7469142461574622247
+    second: pickup_sparkle_ice_29
+  - first:
+      213: -7407639065074480126
+    second: pickup_sparkle_ice_30
+  - first:
+      213: 7618841386177099270
+    second: pickup_sparkle_ice_31
+  - first:
+      213: -640567232725425599
+    second: pickup_sparkle_ice_32
+  - first:
+      213: -5336452868323703735
+    second: pickup_sparkle_ice_33
+  - first:
+      213: 4340323073048364620
+    second: pickup_sparkle_ice_34
+  - first:
+      213: -8436486287505838382
+    second: pickup_sparkle_ice_35
+  - first:
+      213: -579901021983238548
+    second: pickup_sparkle_ice_36
+  - first:
+      213: -6625209843065061250
+    second: pickup_sparkle_ice_37
+  - first:
+      213: 7262412846164648764
+    second: pickup_sparkle_ice_38
+  - first:
+      213: 3875076709108129176
+    second: pickup_sparkle_ice_39
+  - first:
+      213: -974243780593002116
+    second: pickup_sparkle_ice_40
+  - first:
+      213: 8508582431916275260
+    second: pickup_sparkle_ice_41
+  - first:
+      213: -8799769055774277904
+    second: pickup_sparkle_ice_42
+  - first:
+      213: 1051714245228694633
+    second: pickup_sparkle_ice_43
+  - first:
+      213: -4106464052157464571
+    second: pickup_sparkle_ice_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ead33745401e4f0800000000000000
+      internalID: -801354497938051439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cac78ca1eee02c0800000000000000
+      internalID: -4463368381877408719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b3dc41eaefa5b80800000000000000
+      internalID: -8405125730906850538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4163ee85219be1ac0800000000000000
+      internalID: -3882462340294232556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de10af47022ccb90800000000000000
+      internalID: -7220358687785738535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5631823b8e7f9cc00800000000000000
+      internalID: 921540177584198501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778a171895cdf26e0800000000000000
+      internalID: -1860025844098815881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0985f26a401001a0800000000000000
+      internalID: -6845453521929271025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422883f96406306e0800000000000000
+      internalID: -1872547163620736476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b29046d98640a3e0800000000000000
+      internalID: -2044556673007185229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb814ed975d8ba790800000000000000
+      internalID: -7517759745514268482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pickup_sparkle_ice_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cd1fadc814f03e0800000000000000
+      internalID: -2085376029224739705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 58b55200559701b4a8c304f789c7d0ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      pickup_sparkle_ice_0: -801354497938051439
+      pickup_sparkle_ice_1: -4463368381877408719
+      pickup_sparkle_ice_10: -7517759745514268482
+      pickup_sparkle_ice_11: -2085376029224739705
+      pickup_sparkle_ice_2: -8405125730906850538
+      pickup_sparkle_ice_3: -3882462340294232556
+      pickup_sparkle_ice_4: -7220358687785738535
+      pickup_sparkle_ice_5: 921540177584198501
+      pickup_sparkle_ice_6: -1860025844098815881
+      pickup_sparkle_ice_7: -6845453521929271025
+      pickup_sparkle_ice_8: -1872547163620736476
+      pickup_sparkle_ice_9: -2044556673007185229
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,557 @@
+fileFormatVersion: 2
+guid: 85c6d0af06418cc4cba3b08be888a565
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5266065998574720040
+    second: magic_burst_ice_0
+  - first:
+      213: -6640897171310819075
+    second: magic_burst_ice_1
+  - first:
+      213: 6621451886082419747
+    second: magic_burst_ice_2
+  - first:
+      213: 5708695219317968940
+    second: magic_burst_ice_3
+  - first:
+      213: 7505162210182084977
+    second: magic_burst_ice_4
+  - first:
+      213: 6345547154183862462
+    second: magic_burst_ice_5
+  - first:
+      213: -5135290362314907006
+    second: magic_burst_ice_6
+  - first:
+      213: 3812530182814268260
+    second: magic_burst_ice_7
+  - first:
+      213: -5113259153285943424
+    second: magic_burst_ice_8
+  - first:
+      213: 223109692149529288
+    second: magic_burst_ice_9
+  - first:
+      213: -4344182088127767250
+    second: magic_burst_ice_10
+  - first:
+      213: 3599052053575301259
+    second: magic_burst_ice_11
+  - first:
+      213: -697390404971046339
+    second: magic_burst_ice_12
+  - first:
+      213: -2695915717714951633
+    second: magic_burst_ice_13
+  - first:
+      213: -1027400535994522403
+    second: magic_burst_ice_14
+  - first:
+      213: 2163269852111475620
+    second: magic_burst_ice_15
+  - first:
+      213: 4553512687921390532
+    second: magic_burst_ice_16
+  - first:
+      213: 7883093146374134455
+    second: magic_burst_ice_17
+  - first:
+      213: -4872832371917846716
+    second: magic_burst_ice_18
+  - first:
+      213: -4080457156760379503
+    second: magic_burst_ice_19
+  - first:
+      213: 3363995371126454029
+    second: magic_burst_ice_20
+  - first:
+      213: -6625908165683764251
+    second: magic_burst_ice_21
+  - first:
+      213: 8965428445025241753
+    second: magic_burst_ice_22
+  - first:
+      213: 7547713487729132499
+    second: magic_burst_ice_23
+  - first:
+      213: 4000768620106973087
+    second: magic_burst_ice_24
+  - first:
+      213: -7725546057082441830
+    second: magic_burst_ice_25
+  - first:
+      213: -6663407293549111279
+    second: magic_burst_ice_26
+  - first:
+      213: 4010727885437640852
+    second: magic_burst_ice_27
+  - first:
+      213: 8399443370370279161
+    second: magic_burst_ice_28
+  - first:
+      213: 285724926931742544
+    second: magic_burst_ice_29
+  - first:
+      213: 7998130382640703515
+    second: magic_burst_ice_30
+  - first:
+      213: -6750752791022247365
+    second: magic_burst_ice_31
+  - first:
+      213: -2703434830490889271
+    second: magic_burst_ice_32
+  - first:
+      213: -8307785449253791110
+    second: magic_burst_ice_33
+  - first:
+      213: -2551732262551202933
+    second: magic_burst_ice_34
+  - first:
+      213: 198249967026041832
+    second: magic_burst_ice_35
+  - first:
+      213: -9159171857590170362
+    second: magic_burst_ice_36
+  - first:
+      213: 3426194728879995016
+    second: magic_burst_ice_37
+  - first:
+      213: -4030661063545834296
+    second: magic_burst_ice_38
+  - first:
+      213: 7619687561483214347
+    second: magic_burst_ice_39
+  - first:
+      213: 6033203124271905733
+    second: magic_burst_ice_40
+  - first:
+      213: 7966613890459908530
+    second: magic_burst_ice_41
+  - first:
+      213: -3775326382431790067
+    second: magic_burst_ice_42
+  - first:
+      213: -1759147782455524691
+    second: magic_burst_ice_43
+  - first:
+      213: 7583064428543308426
+    second: magic_burst_ice_44
+  - first:
+      213: -4455367698623700037
+    second: magic_burst_ice_45
+  - first:
+      213: -7100705748291653690
+    second: magic_burst_ice_46
+  - first:
+      213: -7745177826582573695
+    second: magic_burst_ice_47
+  - first:
+      213: 6382560922143190319
+    second: magic_burst_ice_48
+  - first:
+      213: 1485551946151373366
+    second: magic_burst_ice_49
+  - first:
+      213: -5340852959574750514
+    second: magic_burst_ice_50
+  - first:
+      213: -6883272485984460834
+    second: magic_burst_ice_51
+  - first:
+      213: 2393376797986178919
+    second: magic_burst_ice_52
+  - first:
+      213: -1806739036289833247
+    second: magic_burst_ice_53
+  - first:
+      213: 6522558625016715716
+    second: magic_burst_ice_54
+  - first:
+      213: -3015363327310850173
+    second: magic_burst_ice_55
+  - first:
+      213: 4612043507679945346
+    second: magic_burst_ice_56
+  - first:
+      213: -7211418176409962247
+    second: magic_burst_ice_57
+  - first:
+      213: 8149752139969537912
+    second: magic_burst_ice_58
+  - first:
+      213: 6002725056464425070
+    second: magic_burst_ice_59
+  - first:
+      213: 1001351080941346849
+    second: magic_burst_ice_60
+  - first:
+      213: -1721135864759999732
+    second: magic_burst_ice_61
+  - first:
+      213: -6987992704427788937
+    second: magic_burst_ice_62
+  - first:
+      213: -1968461885647301545
+    second: magic_burst_ice_63
+  - first:
+      213: -2981398078153404908
+    second: magic_burst_ice_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: magic_burst_ice_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbe03700ec2be6b0800000000000000
+      internalID: -5266065998574720040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df84f1a253bc6d3a0800000000000000
+      internalID: -6640897171310819075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c684f886f14eb50800000000000000
+      internalID: 6621451886082419747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c201b665e0c593f40800000000000000
+      internalID: 5708695219317968940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179b69f1441b72860800000000000000
+      internalID: 7505162210182084977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8be9e3489ef0850800000000000000
+      internalID: 6345547154183862462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282abb79f98cbb8b0800000000000000
+      internalID: -5135290362314907006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b791a6004d8e430800000000000000
+      internalID: 3812530182814268260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f60eb24ed0a09b0800000000000000
+      internalID: -5113259153285943424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magic_burst_ice_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caf48a3515a81300800000000000000
+      internalID: 223109692149529288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1e81c7ac60c54cd49b036dcbd320d12e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      magic_burst_ice_0: -5266065998574720040
+      magic_burst_ice_1: -6640897171310819075
+      magic_burst_ice_2: 6621451886082419747
+      magic_burst_ice_3: 5708695219317968940
+      magic_burst_ice_4: 7505162210182084977
+      magic_burst_ice_5: 6345547154183862462
+      magic_burst_ice_6: -5135290362314907006
+      magic_burst_ice_7: 3812530182814268260
+      magic_burst_ice_8: -5113259153285943424
+      magic_burst_ice_9: 223109692149529288
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

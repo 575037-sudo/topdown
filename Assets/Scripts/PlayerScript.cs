@@ -12,16 +12,18 @@ public class PlayerScript : MonoBehaviour
     HelperScript helper;
     SpriteRenderer sr;
     Rigidbody2D rb;
-    public float attackDelay;
-    public Transform weaponTransform;
-    public float weaponRange;
-    public int weaponDamage;
-    public LayerMask enemyLayer;
+
+    public GameObject weaponColliderUp;
+    public GameObject weaponColliderDown;
+    public GameObject weaponColliderLeft;
+    public GameObject weaponColliderRight;
+
+    public int playerHealth;
 
 
-    
 
- 
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,9 +33,11 @@ public class PlayerScript : MonoBehaviour
         attackAction = InputSystem.actions.FindAction("Attack");
         moveAction = InputSystem.actions.FindAction("Move");
         rb = GetComponent<Rigidbody2D>();
-        
+
 
         sr = GetComponent<SpriteRenderer>();
+
+        playerHealth = 10;
     }
 
     // Update is called once per frame
@@ -41,6 +45,7 @@ public class PlayerScript : MonoBehaviour
     {
         PlayerMove();
         PlayerAttack();
+
 
     }
     public void PlayerMove()
@@ -106,7 +111,6 @@ public class PlayerScript : MonoBehaviour
         if (attackAction.WasPressedThisFrame() && rb.linearVelocityY > 0)
         {
             anim.SetBool("AttackUp", true);
-            StartCoroutine(Attack());
 
         }
         if (attackAction.WasPressedThisFrame() && rb.linearVelocityY < 0)
@@ -132,15 +136,46 @@ public class PlayerScript : MonoBehaviour
         }
 
     }
-    IEnumerator Attack()
+
+    public void EnableUpCollider()
     {
-        Collider2D enemy = Physics2D.OverlapCircle(weaponTransform.position, weaponRange, enemyLayer);
-        yield return new WaitForSeconds(attackDelay);
+        weaponColliderUp.SetActive(true);
+        print("Enabled");
     }
+    public void EnableDownCollider()
+    {
+        weaponColliderDown.SetActive(true);
+    }
+    public void EnableLeftCollider()
+    {
+        weaponColliderLeft.SetActive(true);
+    }
+    public void EnableRightCollider()
+    {
+        weaponColliderRight.SetActive(true);
+    }
+    public void DisableAttackCollider()
+    {
+        weaponColliderUp.SetActive(false);
+        weaponColliderDown.SetActive(false);
+        weaponColliderLeft.SetActive(false);
+        weaponColliderRight.SetActive(false);
+        print("Disabled");
+    }
+
+    public void PlayerTakeDamage()
+    {
+        playerHealth = playerHealth - 1;
+        print(playerHealth);
+        if(playerHealth <= 0)
+        {
+            Destroy(gameObject);
+        }
+
+
+    }
+
 }
-
-
-
 
  
 
