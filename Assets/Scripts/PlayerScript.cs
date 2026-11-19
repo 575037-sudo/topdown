@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerScript : MonoBehaviour
 {
+    public Slime Slime;
     Animator anim;
     InputAction attackAction;
     InputAction moveAction;
@@ -37,7 +38,7 @@ public class PlayerScript : MonoBehaviour
 
         sr = GetComponent<SpriteRenderer>();
 
-        playerHealth = 10;
+     
     }
 
     // Update is called once per frame
@@ -165,7 +166,7 @@ public class PlayerScript : MonoBehaviour
 
     public void PlayerTakeDamage()
     {
-        playerHealth = playerHealth - 1;
+        playerHealth = playerHealth - 10;
         print(playerHealth);
         if(playerHealth <= 0)
         {

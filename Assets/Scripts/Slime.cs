@@ -44,6 +44,13 @@ public class Slime : MonoBehaviour
             }
         }
     }
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("PlayerAttack"))
+        {
+            PlayerScript.PlayerTakeDamage();
+        }
+    }
 
 
     IEnumerator WaitForDestroy()
