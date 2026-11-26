@@ -5,9 +5,9 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AdaptivePerformance;
 
+
 public class Slime : MonoBehaviour
 {
-
     public PlayerScript PlayerScript;
     public DeathPar DeathPar;
     public GameObject DeathParticle;
@@ -15,6 +15,8 @@ public class Slime : MonoBehaviour
     public int SlimeHealth;
     public float alpha = 1.0f;
     public float fadeSpeed = 0.1f;
+
+
 
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -34,10 +36,13 @@ public class Slime : MonoBehaviour
     {
         if (DamageMob.gameObject.CompareTag("PlayerAttack"))
         {
-            SlimeHealth = SlimeHealth - 1;
+            int dmg = Random.Range(1, 3);
+            SlimeHealth = SlimeHealth - dmg;
             print(SlimeHealth);
             if (SlimeHealth <= 0)
             {
+                Manager.slimeCount = Manager.slimeCount - 1;
+                print(Manager.slimeCount);
                 DeathParticle.SetActive(true);
                 StartCoroutine(WaitForDestroy());
                 
@@ -46,9 +51,15 @@ public class Slime : MonoBehaviour
     }
     public void OnTriggerExit2D(Collider2D other)
     {
+
         if (other.gameObject.CompareTag("PlayerAttack"))
         {
-            PlayerScript.PlayerTakeDamage();
+            int atkPlayer = Random.Range(1, 2);
+            if(atkPlayer == 1)
+            {
+                PlayerScript.PlayerTakeDamage();
+            }
+            
         }
     }
 

@@ -1,11 +1,15 @@
 using System.Collections;
+using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEditor.Experimental.GraphView;
 using UnityEditor.Rendering;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal;
 
 public class PlayerScript : MonoBehaviour
 {
+    public Faileds Faileds;
+    public Light2D light;
     public Slime Slime;
     Animator anim;
     InputAction attackAction;
@@ -13,13 +17,17 @@ public class PlayerScript : MonoBehaviour
     HelperScript helper;
     SpriteRenderer sr;
     Rigidbody2D rb;
+    
 
     public GameObject weaponColliderUp;
     public GameObject weaponColliderDown;
     public GameObject weaponColliderLeft;
     public GameObject weaponColliderRight;
 
+    public GameObject FAILED;
+
     public int playerHealth;
+    public int playerLives;
 
 
 
@@ -34,10 +42,10 @@ public class PlayerScript : MonoBehaviour
         attackAction = InputSystem.actions.FindAction("Attack");
         moveAction = InputSystem.actions.FindAction("Move");
         rb = GetComponent<Rigidbody2D>();
-
+        
 
         sr = GetComponent<SpriteRenderer>();
-
+        
      
     }
 
@@ -168,13 +176,47 @@ public class PlayerScript : MonoBehaviour
     {
         playerHealth = playerHealth - 10;
         print(playerHealth);
-        if(playerHealth <= 0)
+        if (playerHealth == 0)
         {
-            Destroy(gameObject);
+            
+            playerLives = playerLives - 1;
+
+            StartCoroutine(FadeDeath());
+
+
+
+        }
+        if (playerHealth <= 0 && playerLives == 0)
+        {
+
+            FAILED.SetActive(true);
+            
         }
 
 
     }
+            IEnumerator FadeDeath()
+        {
+            light.intensity = (0.75f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0.50f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0.25f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0f);
+            gameObject.transform.position = new Vector3(-6.495f, -5.812f, 0f);
+            playerHealth = 100;
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0.25f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0.50f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (0.75f);
+            yield return new WaitForSeconds(0.25f);
+            light.intensity = (1f);
+            
+        }
+
 
 }
 
