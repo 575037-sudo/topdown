@@ -1,7 +1,5 @@
 using System.Collections;
-using Unity.VisualScripting.Antlr3.Runtime;
-using UnityEditor.Experimental.GraphView;
-using UnityEditor.Rendering;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
@@ -25,6 +23,7 @@ public class PlayerScript : MonoBehaviour
     public GameObject weaponColliderRight;
 
     public GameObject FAILED;
+    public GameObject Death;
 
     public int playerHealth;
     public int playerLives;
@@ -190,7 +189,16 @@ public class PlayerScript : MonoBehaviour
         {
 
             FAILED.SetActive(true);
+            StartCoroutine(Ended());
+
+        }
+        if (playerHealth == 0)
+        {
+
+            Death.SetActive(true);
+            StartCoroutine(Waiting());
             
+
         }
 
 
@@ -216,6 +224,16 @@ public class PlayerScript : MonoBehaviour
             light.intensity = (1f);
             
         }
+    IEnumerator Waiting()
+    {
+        yield return new WaitForSeconds(2f);
+        Death.SetActive(false);
+    }
+    IEnumerator Ended()
+    {
+        yield return new WaitForSeconds(2f);
+        InputSystem.DisableDevice(Keyboard.current);
+    }
 
 
 }

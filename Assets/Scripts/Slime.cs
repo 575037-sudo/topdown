@@ -1,9 +1,8 @@
-using JetBrains.Annotations;
+
 using System.Collections;
-using Unity.U2D.Physics;
-using Unity.VisualScripting;
+
 using UnityEngine;
-using UnityEngine.AdaptivePerformance;
+
 
 
 public class Slime : MonoBehaviour
